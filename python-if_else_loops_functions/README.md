@@ -17,3 +17,5 @@ Short Python scripts about conditions, loops, string formatting and functions.
 | 10-add.py | Function that adds two integers |
 | 11-pow.py | Function that computes a to the power of b |
 | 12-fizzbuzz.py | Function that prints Fizz Buzz from 1 to 100 |
+| 100-print_tebahpla.py | Prints the alphabet in reverse, alternating case |
+| 101-remove_char_at.py | Function that removes the character at a position |
